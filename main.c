@@ -179,73 +179,7 @@ void main()
     LCD_Command(0x82); // First line
     LCD_String("AUTO TRICKS");
 
-//    LCD_Command(0xC0); // Second line
-//    LCD_String("I2C_4BIT_MODE");
-
     while(1);
-    
- //////////////////////////////////////////////////////////////////   
-    
-//LCD_String("HELLO WORLD   ");   
-//while(1)
-//{
-//    //LCD_Command(0x18);  // shift display left
-//    LCD_Command(0x1C);  // shift display right
-//    __delay_ms(300);     // control speed
-//}
-    
-//////////////////////////////////////////////////////////////////
-    
-//while(1)
-//{
-//    // Show on upper line
-//    LCD_Command(0x83);  // Line 1
-//    LCD_String("HELLO WORLD");
-//    
-//    LCD_Command(0xC0);  // Clear line 2 (optional)
-//    LCD_String("                ");  
-//
-//    __delay_ms(2000);    // 2 seconds
-//
-//    // Show on lower line
-//    LCD_Command(0x01);  // Clear display
-//
-//    LCD_Command(0xC0);  // Line 2
-//    LCD_String("EMBEDDED PROJECT");
-//
-//    __delay_ms(2000);    // 2 seconds
-//
-//    LCD_Command(0x01);  // Clear before repeat
-//}
-    
-//char line1[] = "HELLO WORLD SCROLLING DEMO   ";
-//char line2[] = "EMBEDDED SYSTEM PROJECT     ";
-//
-//int i = 0;
-//int j = (int)strlen(line2) - 16;
-//
-//while(1)
-//{
-//    // Upper line ? LEFT
-//    LCD_Command(0x80);
-//    for(int k = 0; k < 16; k++)
-//    {
-//        LCD_Char(line1[i + k]);
-//    }
-//
-//    // Lower line ? RIGHT
-//    LCD_Command(0xC0);
-//    for(int k = 0; k < 16; k++)
-//    {
-//        LCD_Char(line2[j + k]);
-//    }
-//
-//    __delay_ms(300);
-//
-//    i++;
-//    j--;
-//
-//    if(i >= strlen(line1) - 16) i = 0;
-//    if(j <= 0) j = strlen(line2) - 16;
-//}
 }
+    
+ 
